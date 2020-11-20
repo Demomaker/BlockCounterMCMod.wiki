@@ -2,9 +2,13 @@ Welcome to the BlockCounterMCMod wiki!
 
 It is the first minecraft mod to count blocks only.
 It is still in its early stages.
+Usage : `/blockcounter countblocks <firstPositionX> <firstPositionY> <firstPositionZ> <secondPositionX> <secondPositionY> <secondPositionZ> [optionalBlockFilter]`
+It is recommended for now to not use this in a too big area.
+With a 500 x 500 x 256 area the command goes well, but beyond that it starts getting slow and might even crash the game.
+
 The creator of the mod, Demomaker, is currently in University, so he doesn't have much time to fix issues right now.
 
-If you're having an issue with the mod, try out what I say below :
+If you're having an issue with the mod that isn't about the features, try out what I say below :
 - If you get something like in this image : https://ibb.co/hHfKLN0 , this means that you are not using a version supported by the mod yet. You need to use either 1.16.1 forge or 1,16.2 forge to run the mod. 
 
 - If Minecraft crashes when launching with the mod, that means that you do not have the correct version or that there are mods in your mods folder that are not compatible with your Forge version. 
