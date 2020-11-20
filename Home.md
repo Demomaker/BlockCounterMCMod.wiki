@@ -8,4 +8,6 @@ With a 500 x 500 x 256 area the command goes well, but beyond that it starts get
 
 The creator of the mod, Demomaker, is currently in University, so he doesn't have much time to fix issues right now.
 
+Follow the [Mod issues guide](https://github.com/Demomaker/BlockCounterMCMod/wiki/Mod-issues-guide) to fix issues you are having with the mod. 
+
 Thank you for trying out my mod.
