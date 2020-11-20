@@ -5,8 +5,8 @@ If you're having an issue with the mod that isn't about the features, try out wh
 
 - Normally, it takes some time before the game finishes loading, because Forge is loading all the mods in the mods folder. You should see some text indicating what is happening in the loading screen.
 
--Otherwise, if Minecraft is really stuck at the loading screen and nothing is happening (or the game freezes and crashes), either Forge or my mod doesn't perform well on your computer. It might also be the amount of RAM allocated to Minecraft that is not enough, here is a tutorial on that : https://www.youtube.com/watch?v=CHX7qmsLfDY .
+- Otherwise, if Minecraft is really stuck at the loading screen and nothing is happening (or the game freezes and crashes), either Forge or my mod doesn't perform well on your computer. It might also be the amount of RAM allocated to Minecraft that is not enough, here is a tutorial on that : https://www.youtube.com/watch?v=CHX7qmsLfDY .
 
--If you tried all this and nothing works, maybe try waiting for a long time in the loading screen to see if anything changes while you wait. On some computers, it takes some time for the loading screen to finish. 
+- If you tried all this and nothing works, maybe try waiting for a long time in the loading screen to see if anything changes while you wait. On some computers, it takes some time for the loading screen to finish. 
 
 I hope this helps.
