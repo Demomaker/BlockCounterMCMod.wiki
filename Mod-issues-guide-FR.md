@@ -1,4 +1,4 @@
-Si vous avez un problème avec le mod qui n'a pas rapport avec les fonctionnalités, essayez ce que je dis ci-dessous : 
+Si vous avez un problème avec la version Forge du mod qui n'a pas rapport avec les fonctionnalités, essayez ce que je dis ci-dessous : 
 
 - Si vous obtenez quelque chose comme dans cette image : https://ibb.co/hHfKLN0, cela veut dire que vous n'utilisez pas une version supportée par le mod. Vous avez besoin de forge 1.16.1 ou forge 1.16.2 pour exécuter le mod.
 
