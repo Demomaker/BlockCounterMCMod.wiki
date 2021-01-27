@@ -1,4 +1,4 @@
-If you're having an issue with the mod that isn't about the features, try out what I say below :
+If you're having an issue with the forge version of the mod that isn't about the features, try out what I say below :
 - If you get something like in this image : https://ibb.co/hHfKLN0 , this means that you are not using a version supported by the mod yet. You need to use either 1.16.1 forge or 1,16.2 forge to run the mod. 
 
 - If Minecraft crashes when launching with the mod, that means that you do not have the correct version or that there are mods in your mods folder that are not compatible with your Forge version. 
